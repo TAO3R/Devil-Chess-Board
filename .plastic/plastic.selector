@@ -1,0 +1,4 @@
+repository "DevilChessboard@timedifference@cloud.cn"
+  path "/"
+    smartbranch "/main"                                               
+     
